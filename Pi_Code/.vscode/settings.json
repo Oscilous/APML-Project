@@ -1,0 +1,5 @@
+{
+    "remote.SSH.remotePath": "/home/pi/Desktop/AML_Project",
+    "python-envs.defaultEnvManager": "ms-python.python:system",
+    "python-envs.pythonProjects": [],
+}
